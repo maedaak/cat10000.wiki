@@ -20,6 +20,6 @@ Windowsのローカル環境のJekyllで試してから、GitHub Pagesに適用�
 
 ## 参照
 ### code4lib japan 2021ライトニングトーク
-発表資料 https://www.slideshare.net/genroku/web-listjs-jekyll-github-pages
-GitHub Pagesで作ったサンプルページ https://maedaak.github.io/listjs_jikyll-test
+- 発表資料 https://www.slideshare.net/genroku/web-listjs-jekyll-github-pages
+- GitHub Pagesで作ったサンプルページ https://maedaak.github.io/listjs_jikyll-test
  
