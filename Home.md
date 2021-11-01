@@ -5,7 +5,7 @@ GitHub PagesでList.jsとJekyllを使うにあたり、どの程度の規模ま�
 
 ## 使用データ
 NACSIS-CATの総合目録データベースのCC-BY書誌情報を使用。
-そのままだとRDFなため、大学図書館員のための図書館システム開発練習用データ(https://mbc.dl.itc.u-tokyo.ac.jp/data4librarysystem/)の図書書誌TSVから、先頭１万件を抽出して使っている。
+そのままだとRDFなため、大学図書館員のための図書館システム開発練習用データ( https://mbc.dl.itc.u-tokyo.ac.jp/data4librarysystem/ )の図書書誌TSVから、先頭１万件を抽出して使っている。
 
 https://mbc.dl.itc.u-tokyo.ac.jp/data4librarysystem/
 
