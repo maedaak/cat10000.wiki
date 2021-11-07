@@ -1,7 +1,7 @@
 # 開発について
 
 ## ドキュメント
-- Readme.mdにあり
+- Readme.md ( https://github.com/maedaak/cat10000/blob/main/Readme.md )にあり
 
 ## 今後の拡張
 - 検討中
